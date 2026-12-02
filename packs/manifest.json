@@ -1,0 +1,83 @@
+{
+  "version": 1,
+  "source": "tesseract-ocr/tessdata_fast (Apache-2.0)",
+  "packs": [
+    {
+      "code": "eng",
+      "name": "English",
+      "file": "eng.traineddata.gz",
+      "size": 1967599,
+      "sha256": "f22e6d9b2804c62b69c5d2afd9007724469ded1c523f939be743bf829fcf9c6d"
+    },
+    {
+      "code": "fas",
+      "name": "Persian (فارسی)",
+      "file": "fas.traineddata.gz",
+      "size": 309225,
+      "sha256": "36b06ed69b1bf7d9c0ea98de1e0d73e9f2d4213d9dccba1c73005d1a978a5f99"
+    },
+    {
+      "code": "ara",
+      "name": "Arabic (العربية)",
+      "file": "ara.traineddata.gz",
+      "size": 716700,
+      "sha256": "6f2683d88a1f93f02b71a35be7d7d08f4a18e9fbfacdec98f6966362b54ae2d2"
+    },
+    {
+      "code": "chi_sim",
+      "name": "Chinese simplified (简体中文)",
+      "file": "chi_sim.traineddata.gz",
+      "size": 1723376,
+      "sha256": "ed85cc1662e3b47492c22a63e9e7e71bdbc67d638a0a783520244b2d7fa7e15a"
+    },
+    {
+      "code": "spa",
+      "name": "Spanish (Español)",
+      "file": "spa.traineddata.gz",
+      "size": 1127456,
+      "sha256": "809333af68aa83502859921c85b8965b011528baef4c49836668872b69dbd6a3"
+    },
+    {
+      "code": "hin",
+      "name": "Hindi (हिन्दी)",
+      "file": "hin.traineddata.gz",
+      "size": 923147,
+      "sha256": "8fa12cc307ccfe0bfbb95b31232aa8cce815693cb7564ba00f9f57023ec0668a"
+    },
+    {
+      "code": "fra",
+      "name": "French (Français)",
+      "file": "fra.traineddata.gz",
+      "size": 606702,
+      "sha256": "fcbca540f9f28d259716771707ea3f8e9ea0a909d0c9661287cda900cca81ea2"
+    },
+    {
+      "code": "rus",
+      "name": "Russian (Русский)",
+      "file": "rus.traineddata.gz",
+      "size": 1599713,
+      "sha256": "aba5ad36f83aa102cda23b8d7fb6682ce976da34796f91787a3e490727a8372d"
+    },
+    {
+      "code": "por",
+      "name": "Portuguese (Português)",
+      "file": "por.traineddata.gz",
+      "size": 1000041,
+      "sha256": "052409525705eb2bf0dce146f8293e8a8302d3b061ee4497ffbdea76e17d3305"
+    },
+    {
+      "code": "deu",
+      "name": "German (Deutsch)",
+      "file": "deu.traineddata.gz",
+      "size": 850737,
+      "sha256": "1227db2cc58218d255733a08491a4fc28a3d24463b37c4dc05be63e5cde63162"
+    },
+    {
+      "code": "jpn",
+      "name": "Japanese (日本語)",
+      "file": "jpn.traineddata.gz",
+      "size": 1519725,
+      "sha256": "aad7bdb8ea84183a957ae283fee93d38e449a9243c5069d14c2b07c591e2726a"
+    }
+  ]
+}
