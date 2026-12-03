@@ -1,4 +1,20 @@
+<div align="center">
+
+<img src="docs/logo.png" alt="AquilaShield" width="100" />
+
 # AquilaShield — OCR Language Packs
+
+![Release](https://img.shields.io/badge/packs-v1-1f6bff)
+![Languages](https://img.shields.io/badge/languages-11-16a34a)
+![Integrity](https://img.shields.io/badge/integrity-SHA--256%20pinned-0a1d47)
+[![Data license](https://img.shields.io/badge/language%20data-Apache%202.0-blue)](LICENSE)
+
+Part of **AquilaShield (سپر عقاب)** by Hamid Yarali ·
+[Local edition](https://github.com/HamidYaraliOfficial/AquilaShield-Local)
+
+</div>
+
+---
 
 Language data that the **AquilaShield (سپر عقاب)** browser extension downloads on demand to read text inside images
 (screenshots, scanned documents, photos of cards) before they are uploaded, so sensitive values can be masked or the upload blocked.
@@ -43,3 +59,6 @@ installing it, so a modified file is rejected. Packs added here later (new langu
 
 Language data: © Google / Tesseract OCR contributors, [Apache License 2.0](LICENSE), taken unchanged (gzip only) from
 `tesseract-ocr/tessdata_fast`. Packaging for AquilaShield by Hamid Yarali (حمید یارعلی).
+
+The name "AquilaShield" / «سپر عقاب» and the logo (`docs/logo.png`) are © 2026 Hamid Yarali, all rights reserved; they are
+not covered by the Apache License and may not be used for other products.
